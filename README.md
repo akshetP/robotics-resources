@@ -63,6 +63,7 @@ A complete library of resources that caters to all levels of Roboticists.
 - [ROS2 Tutorials - ROS2 Humble For Beginners](https://www.youtube.com/playlist?list=PLLSegLrePWgJudpPUof4-nVFHGkB62Izy)
 - [Self-Driving Cars with ROS 2 & Autoware](https://www.youtube.com/playlist?list=PLL57Sz4fhxLpCXgN0lvCF7aHAlRA5FoFr)
 - [ROS2 Tutorials](https://www.youtube.com/playlist?list=PLNw2RD-1J5YZbyWXCpas9zPJldfphPi4Q)
+- [BotsTest](https://botstest.com/) - [ROS 2 application roadmap](https://botstest.com/roadmaps/build/ros2-system-development/) for integrating nodes, testing launch configuration, and documenting a handover.
 
 **6. YouTube Channels/Playlists/Courses to Learn Robotics**
 
