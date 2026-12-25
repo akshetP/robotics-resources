@@ -17,6 +17,7 @@ A complete library of resources that caters to all levels of Roboticists.
 - [The Open Motion Planning Library](https://ompl.kavrakilab.org/)
 - [Robot-Overlord-App](https://github.com/marginallyclever/robot-overlord-app)
 - [robot-models](https://github.com/global-robot-index/robot-models) - Converts URDF and MJCF robot descriptions into web-ready 3D models with named joints and limits. [Try a UR5e in the browser](https://globalrobotindex.com/en/robots/universal-robots-ur5e?utm_source=robotics-resources&utm_medium=referral&utm_campaign=robot_tools_jan27&utm_content=open_source_projects#model3d).
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - itwalks teaches a small legged robot with hobby servos to walk in simulation and writes the program for its Arduino, ESP32 or Raspberry Pi Pico.
 - Find more projects [here](https://www.openrobothardware.org/linkedprojects/)!
 
 **2. Robotics Projects**
