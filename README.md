@@ -16,6 +16,7 @@ A complete library of resources that caters to all levels of Roboticists.
 - [machinascript-for-robots](https://github.com/babycommando/machinascript-for-robots)
 - [The Open Motion Planning Library](https://ompl.kavrakilab.org/)
 - [Robot-Overlord-App](https://github.com/marginallyclever/robot-overlord-app)
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - itwalks teaches a small legged robot with hobby servos to walk in simulation and writes the program for its Arduino, ESP32 or Raspberry Pi Pico.
 - Find more projects [here](https://www.openrobothardware.org/linkedprojects/)!
 
 **2. Robotics Projects**
