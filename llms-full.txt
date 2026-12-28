@@ -1,6 +1,6 @@
 # Get Into Robotics: full summary for language models
 
-Last updated: 2026-07-29
+Last updated: 2026-12-28
 Canonical site: https://getintorobotics.com/
 Editor: Akshet Patel (https://akshetpatel.com/)
 Source repository: https://github.com/akshetP/robotics-resources
@@ -50,6 +50,7 @@ Direct answer: Get Into Robotics is a curated robotics resources library with 99
 - Collections cover open-source projects, learning repositories, ROS, ROS 2, YouTube, university courses, books and simulators.
 - The site is edited by Akshet Patel and published at https://getintorobotics.com/
 - Content is free to browse. External links may lead to third-party sites with their own terms.
+- Microsoft Clarity is used for anonymised usage analytics across the site.
 - The public source list is maintained on GitHub at https://github.com/akshetP/robotics-resources
 
 ## Site map of important URLs

@@ -9,7 +9,15 @@ from pathlib import Path
 
 DOMAIN = "https://getintorobotics.com"
 TODAY = "2026-07-29"
+SITE_UPDATED = "2026-12-28"
 ROOT = Path(__file__).resolve().parent.parent
+CLARITY_SNIPPET = """    <script>
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zzvd3a0fs1");
+    </script>"""
 
 
 def extract_details_blocks(html: str):
@@ -241,6 +249,7 @@ def head(
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <link rel="stylesheet" href="{css_href(depth)}">{schema_html}
+{CLARITY_SNIPPET}
 </head>"""
 
 
@@ -526,7 +535,7 @@ def main() -> None:
                 "description": "Learn who maintains Get Into Robotics, how resources are curated, and how to contribute or report issues.",
                 "isPartOf": {"@id": f"{DOMAIN}/#website"},
                 "inLanguage": "en-GB",
-                "dateModified": TODAY,
+                "dateModified": SITE_UPDATED,
                 "mainEntity": {"@id": f"{DOMAIN}/#organization"},
             },
             {
@@ -551,7 +560,7 @@ def main() -> None:
             <header class="page-hero">
                 <h1 class="page-hero__title">About Get Into Robotics</h1>
                 <p class="page-hero__lead">Get Into Robotics is a curated library of robotics learning resources edited by Akshet Patel. It exists to shorten the path from curiosity to a clear next tutorial, course, project or simulator.</p>
-                <p class="page-hero__meta">Last updated {TODAY}</p>
+                <p class="page-hero__meta">Last updated {SITE_UPDATED}</p>
             </header>
             <section class="answer-card">
                 <p class="answer-card__label">Direct answer</p>
@@ -571,7 +580,7 @@ def main() -> None:
                 <h2>Trust and transparency</h2>
                 <ul>
                     <li>External destinations keep their own licences, pricing and privacy policies.</li>
-                    <li>Microsoft Clarity is used for anonymised usage analytics on the homepage experience.</li>
+                    <li>Microsoft Clarity is used for anonymised usage analytics across the site.</li>
                 </ul>
             </section>
             <section class="content-block">
@@ -593,6 +602,7 @@ def main() -> None:
         ("How often is the library updated?", "The collections are reviewed periodically and when the community reports broken links. Each topic page shows a last-updated date, and the GitHub repository tracks proposed changes."),
         ("Can I suggest a new resource?", "Yes. Open an issue or pull request on the GitHub repository with the URL, a short description and the collection it belongs in."),
         ("Is Get Into Robotics affiliated with ROS or Open Robotics?", "No. The site is an independent educational directory. Names such as ROS, Gazebo and Autoware belong to their respective organisations."),
+        ("Does Get Into Robotics use analytics?", "Yes. Microsoft Clarity is used for anonymised usage analytics across the site. Linked third-party resources keep their own privacy policies."),
     ]
     faq_schema = {
         "@context": "https://schema.org",
@@ -607,7 +617,7 @@ def main() -> None:
                 "description": "Answers to common questions about learning robotics, choosing ROS 2, picking simulators and using the Get Into Robotics library.",
                 "isPartOf": {"@id": f"{DOMAIN}/#website"},
                 "inLanguage": "en-GB",
-                "dateModified": TODAY,
+                "dateModified": SITE_UPDATED,
                 "mainEntity": [
                     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                     for q, a in faqs

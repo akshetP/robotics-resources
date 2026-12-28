@@ -11,6 +11,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DOMAIN = "https://getintorobotics.com"
+CLARITY_ID = "zzvd3a0fs1"
+CLARITY_DISCLOSURE = (
+    "Microsoft Clarity is used for anonymised usage analytics across the site."
+)
 HTML_ENTITY = re.compile(r"&(?:amp|lt|gt|quot);")
 EM_DASH = "\u2014"
 EN_DASH = "\u2013"
@@ -154,6 +158,13 @@ def main() -> None:
 
         failures.extend(language_failures(path, source))
 
+        if "https://www.clarity.ms/tag/" not in source or CLARITY_ID not in source:
+            failures.append(f"{relative}: missing Microsoft Clarity tag {CLARITY_ID}")
+        if "rysi5use9x" in source:
+            failures.append(f"{relative}: contains a retired Clarity project ID")
+        if "homepage experience" in source:
+            failures.append(f"{relative}: still describes Clarity as homepage-only")
+
         if path.name == "404.html":
             if robots != "noindex, follow":
                 failures.append(f"{relative}: expected noindex, follow")
@@ -221,6 +232,55 @@ def main() -> None:
         source = path.read_text(encoding="utf-8")
         if f'"url": "{DOMAIN}/images/logo.png"' not in source:
             failures.append(f"{path.relative_to(ROOT)}: Organisation logo is incorrect")
+
+    about = (ROOT / "about" / "index.html").read_text(encoding="utf-8")
+    about_modified = match(
+        r'"@type": "AboutPage"[\s\S]*?"dateModified": "([^"]+)"',
+        about,
+    )
+    about_visible = match(r"Last updated ([0-9]{4}-[0-9]{2}-[0-9]{2})", about)
+    if CLARITY_DISCLOSURE not in about:
+        failures.append("about/index.html: missing site-wide Clarity disclosure")
+    if not about_modified or about_modified != about_visible:
+        failures.append("about/index.html: visible last-updated date must match AboutPage dateModified")
+
+    faq = (ROOT / "faq" / "index.html").read_text(encoding="utf-8")
+    faq_modified = match(
+        r'"@type": "FAQPage"[\s\S]*?"dateModified": "([^"]+)"',
+        faq,
+    )
+    if "Does Get Into Robotics use analytics?" not in faq:
+        failures.append("faq/index.html: missing analytics FAQ")
+    if CLARITY_DISCLOSURE not in faq:
+        failures.append("faq/index.html: analytics FAQ does not match the site-wide disclosure")
+
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    home_modified = match(
+        r'"@type": "CollectionPage"[\s\S]*?"dateModified": "([^"]+)"',
+        home,
+    )
+
+    llms_full = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
+    llms_updated = match(r"Last updated: ([0-9]{4}-[0-9]{2}-[0-9]{2})", llms_full)
+    if CLARITY_DISCLOSURE not in llms_full:
+        failures.append("llms-full.txt: missing site-wide Clarity disclosure")
+    if llms_updated != about_modified:
+        failures.append("llms-full.txt: Last updated must match the About page date")
+
+    sitemap_lastmods = dict(
+        re.findall(
+            r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>",
+            sitemap,
+        )
+    )
+    expected_lastmods = {
+        f"{DOMAIN}/": home_modified,
+        f"{DOMAIN}/about/": about_modified,
+        f"{DOMAIN}/faq/": faq_modified,
+    }
+    for url, expected in expected_lastmods.items():
+        if not expected or sitemap_lastmods.get(url) != expected:
+            failures.append(f"sitemap.xml: {url} lastmod must match the page dateModified")
 
     for relative in ("llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"):
         path = ROOT / relative

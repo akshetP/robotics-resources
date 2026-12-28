@@ -7,8 +7,8 @@ The site helps learners answer: where to start in robotics, which ROS or ROS 2 t
 ## Primary pages
 
 - [Home](https://getintorobotics.com/): Overview of the library, search, and all curated collections
-- [About](https://getintorobotics.com/about/): Editor, curation approach and trust information
-- [FAQ](https://getintorobotics.com/faq/): Common questions about learning robotics and using this library
+- [About](https://getintorobotics.com/about/): Editor, curation approach, trust information and site analytics disclosure
+- [FAQ](https://getintorobotics.com/faq/): Common questions about learning robotics, using this library and site analytics
 
 ## Guides
 
