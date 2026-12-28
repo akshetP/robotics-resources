@@ -12,7 +12,7 @@ A complete library of resources that caters to all levels of Roboticists.
 - [OpenPodCar](https://github.com/OpenPodcar/OpenPodcar) - The OpenPodcar is an affordable and open-source hardware and software platform for self-driving car research.
 - [Mini Pupper](https://minipupperdocs.readthedocs.io/en/latest/index.html) - ROS, OpenCV, Open-source, Pi Robot Dog.
 - [EROS - 1](https://github.com/PENS-EROS) - Open Source Robot soccer project.
-- [Hexapod](https://markwtech.com/robots/hexapod/)
+- [Hexapod](https://www.instructables.com/Hexapod-Robot/)
 - [machinascript-for-robots](https://github.com/babycommando/machinascript-for-robots)
 - [The Open Motion Planning Library](https://ompl.kavrakilab.org/)
 - [Robot-Overlord-App](https://github.com/marginallyclever/robot-overlord-app)
@@ -93,11 +93,11 @@ A complete library of resources that caters to all levels of Roboticists.
 - [Robotics by Indian Institute of Technology, Kharagpur](https://www.youtube.com/playlist?list=PLbRMhDVUMngcdUbBySzyzcPiFTYWr4rV_)
 
 ***Courses***
-- [Self-Driving Cars with Duckietown](https://duckietown.com/mooc/)
+- [Self-Driving Cars with Duckietown](https://duckietown.com/self-driving-cars-with-duckietown-mooc/)
 - [Introduction To Robotics by Massachusetts Institute of Technology](https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/)
 - [QUT Robot Academy by QUT (Queensland University of Technology)](https://robotacademy.net.au/)
 - [Introduction to Robotics by Stanford University](https://see.stanford.edu/Course/CS223A)
-- [Introduction to Mobile Robotics by The University of Freiburg](http://ais.informatik.uni-freiburg.de/teaching/ss16/robotics/index_en.php)
+- [Introduction to Mobile Robotics by The University of Freiburg](https://rl.informatik.uni-freiburg.de/teaching/ss24/mobile-robotics)
 - [Applied robot design by Stanford University](https://www.youtube.com/user/StanfordCS235/videos)
 - [Underactuated Robotics by MIT Computer Science and Artificial Intelligence Laboratory (CSAIL)](https://underactuated.csail.mit.edu/index.html)
 - [Advanced Robotics by University of California, Berkeley](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19/)
@@ -108,8 +108,8 @@ A complete library of resources that caters to all levels of Roboticists.
 - [ROS Robot Programming](https://www.pishrobot.com/wp-content/uploads/2021/05/ros-robot-programming-book-by-turtlebo3-developers-en.pdf)
 - [Learning ROS for Robotics Programming](https://github.com/fjibj/ROSplay/blob/master/Learning%20ROS%20for%20Robotics%20Programming%20-%20Second%20Edition.pdf)
 - [A Gentle Introduction to ROS](https://jokane.net/agitr/agitr-letter.pdf)
-- [Programming Robots with ROS](http://alvarestech.com/temp/capp/GDT_Forma3D/Programming%20Robots%20with%20ROS%20by%20Morgan%20Quigley,%20Brian%20Gerkey,%20William%20D.%20Smart%20(z-lib.org).pdf)
-- [Robot Operating System for Absolute Beginners](http://wiki.iranros.com/wp-content/uploads/2019/10/Lentin-Joseph-Robot-Operating-SystemROSfor-Absolute-Beginners_IRANROS.COM2018.pdf)
+- [Programming Robots with ROS](https://www.amazon.co.uk/Programming-Robots-ROS-Practical-Introduction/dp/1449323898)
+- [Robot Operating System for Absolute Beginners](https://www.amazon.co.uk/Robot-Operating-System-Absolute-Beginners/dp/148427749X)
 
 **8. Robotic Simulators**
 - [gym-duckietown](https://github.com/duckietown/gym-duckietown)
@@ -118,14 +118,14 @@ A complete library of resources that caters to all levels of Roboticists.
 - [RoboDK](https://robodk.com/)
 - [Webots](https://cyberbotics.com/)
 - [CoppeliaSim](https://coppeliarobotics.com/)
-- [AWS RoboMaker](https://aws.amazon.com/robomaker/)
+- [Drake](https://drake.mit.edu/)
 - [MORSE](https://morse-simulator.github.io/)
 - [Simscape](https://uk.mathworks.com/products/simscape.html)
 - [AGX Dynamics](https://www.algoryx.se/agx-dynamics/)
-- [Cenit FastSuite Edition 2](https://www.cenit.com/en_EN/solutions-services/software-solutions/fastsuite-edition-2.html)
+- [Cenit FastSuite Edition 2](https://www.fastsuite.com/software/fastsuite-edition-2)
 - [Dassault Systemes 3D Experience](https://www.3ds.com/products/delmia/industrial-engineering/robotics)
 - [Open Modelica](https://openmodelica.org/)
-- [Siemens Robotics](https://plm.sw.siemens.com/en-US/nx/manufacturing/robotic-machining-programming/)
+- [Siemens Robotics](https://www.siemens.com/en-us/products/nx-manufacturing/robotic-machining-programming/)
 - [ABB Robot Studio](https://new.abb.com/products/robotics/robotstudio)
 - [realvirtual.io](https://realvirtual.io/)
 - [twin](https://www.digifai.com/en/twin/)

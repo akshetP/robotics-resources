@@ -27,8 +27,8 @@ Direct answer: Get Into Robotics is a curated robotics resources library with 99
 4. ROS 2 resources (5 links): beginner and Humble crash courses, Autoware self-driving material and general ROS 2 tutorial playlists.
 5. YouTube channels and playlists (21 links): 10 channels and 11 lecture or course playlists spanning mathematics, manipulation, underactuated robotics, dynamics and control.
 6. Free university courses (8 links): Duckietown MOOC, MIT, QUT Robot Academy, Stanford, Freiburg, MIT CSAIL underactuated robotics and UC Berkeley advanced robotics.
-7. Books to learn robotics (6 links): ROS-focused books available as online PDFs for learners who prefer long-form reading.
-8. Robotic simulators (21 links): gym-duckietown, NVIDIA Isaac Sim, Gazebo, RoboDK, Webots, CoppeliaSim, AWS RoboMaker, MORSE, Simscape, AGX Dynamics, industrial suites, MuJoCo, Unity and related tools.
+7. Books to learn robotics (6 links): ROS-focused books for learners who prefer long-form reading.
+8. Robotic simulators (21 links): gym-duckietown, NVIDIA Isaac Sim, Gazebo, RoboDK, Webots, CoppeliaSim, Drake, MORSE, Simscape, AGX Dynamics, industrial suites, MuJoCo, Unity and related tools.
 
 ## Recommended starting paths
 
