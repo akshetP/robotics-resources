@@ -81,6 +81,7 @@ Resources are selected for educational usefulness, accessibility and relevance t
 - Brand: Get Into Robotics / Robotics Resources Library
 - Editor: Akshet Patel
 - Personal site: https://akshetpatel.com/
+- Latest Robotics News: https://latestroboticsnews.com/
 - GitHub: https://github.com/akshetP
 - LinkedIn: https://linkedin.com/in/akshetpatel
 - YouTube: https://www.youtube.com/@akshetpatel

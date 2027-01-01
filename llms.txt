@@ -32,3 +32,4 @@ The site helps learners answer: where to start in robotics, which ROS or ROS 2 t
 - [XML sitemap](https://getintorobotics.com/sitemap.xml)
 - [GitHub repository](https://github.com/akshetP/robotics-resources)
 - [Editor website](https://akshetpatel.com/)
+- [Latest Robotics News](https://latestroboticsnews.com/): Robotics news, research and events, updated every morning, by the same editor
